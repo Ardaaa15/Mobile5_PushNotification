@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1082447461646",
+    "project_id": "tokorianfarah",
+    "storage_bucket": "tokorianfarah.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1082447461646:android:e730e359c5d1dd8ff3ab5f",
+        "android_client_info": {
+          "package_name": "com.toko.rianfarah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDGGnzNjjXwhIFPCsy5ag5TlhTj4RAzb9E"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
